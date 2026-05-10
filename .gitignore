@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.streamlit/
+artifacts/models/
+artifacts/outputs/
+*.pyc
+*.log
